@@ -13,7 +13,7 @@
 
 
 ![Menu Page](img/menupage.png)
-**Menu Page** - A visually inviting layout showcasing six signature coffee drinks, each with a photo, warm description, and price in pesos. 
+**Menu Page** - A visually inviting layout showcasing six signature coffee drinks, each with a photo, warm description, and prices. 
 
 
 ![About Us Page](img/aboutuspage.png)
@@ -26,8 +26,8 @@
 
 ## About the Authors
 
-| ![Author1](https://github.com/shenadp.png?size=150) | ![Author2](https://github.com/Daiyukisen.png?size=150) |
+| <img src="https://github.com/shenadp.png" width="150" style="border-radius:50%"> | <img src="https://github.com/Daiyukisen.png" width="150" style="border-radius:50%"> |
 |---|---|
 | **Name:** Shena Pebula | **Name:** Mary Dianne Millendez |
 | **Email:** 202380275@psu.palawan.edu.ph | **Email:** 202380305@psu.palawan.edu.ph |
-| <a href="https://www.facebook.com/shoooooeeeee"><img src="icons/facebook.svg" width="30"/></a> <a href="https://github.com/shenadp"><img src="icons/github.svg" width="30"/> | <a href="https://www.facebook.com/mary.dianne.ortiz.millendez"><img src="icons/facebook.svg" width="30"/></a> <a href="https://github.com/Daiyukisen"><img src="icons/github.svg" width="30"/></a> |
+| <a href="https://www.facebook.com/shoooooeeeee"> <img src="icons/facebook.svg" width="30"/></a> <a href="https://github.com/shenadp"> <img src="icons/github.svg" width="30"/> | <a href="https://www.facebook.com/mary.dianne.ortiz.millendez"> <img src="icons/facebook.svg" width="30"/></a> <a href="https://github.com/Daiyukisen"> <img src="icons/github.svg" width="30"/></a> |
