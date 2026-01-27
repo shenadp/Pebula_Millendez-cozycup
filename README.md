@@ -7,6 +7,22 @@
 - 📝 Coffee Stories
 - 🌟 Customer Reviews
 
+## Screen Captures
+![Homepage](img/homepage.png)
+**Home Page** - A warm, welcoming home page of CozyCup Cafe website. 
+
+
+![Menu Page](img/menupage.png)
+**Menu Page** - A visually inviting layout showcasing six signature coffee drinks, each with a photo, warm description, and price in pesos. 
+
+
+![About Us Page](img/aboutuspage.png)
+**About Us Page** - A warm and minimalist section that tells about the CozyCup. 
+
+
+![Contact Page](img/contactpage.png)
+**Contact Page** - A warm and accessible section inviting visitors to reach out with questions or feedback. 
+
 
 ## About the Authors
 
