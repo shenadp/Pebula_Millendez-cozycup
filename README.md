@@ -30,4 +30,4 @@
 |---|---|
 | **Name:** Shena Pebula | **Name:** Mary Dianne Millendez |
 | **Email:** 202380275@psu.palawan.edu.ph | **Email:** 202380305@psu.palawan.edu.ph |
-| <a href="https://www.facebook.com/shoooooeeeee"><img src="icons/facebook.svg" width="30"/></a> <a href="https://github.com/shenadp"><img src="icons/github.svg" width="30"/> | <a href="https://www.facebook.com/mary.dianne.ortiz.millendez"><img src="icons/facebook.svg" width="30"/></a> <a href="https://github.com/Daiyukisen"><img src="icons/github.svg" width="30"/></a> |
+| <a href="https://www.facebook.com/shoooooeeeee"><img src="icons/Facebook.svg" width="30"/></a> <a href="https://github.com/shenadp"><img src="icons/Github.svg" width="30"/> | <a href="https://www.facebook.com/mary.dianne.ortiz.millendez"><img src="icons/Facebook.svg" width="30"/></a> <a href="https://github.com/Daiyukisen"><img src="icons/Github.svg" width="30"/></a> |
